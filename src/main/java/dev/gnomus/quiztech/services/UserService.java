@@ -1,12 +1,12 @@
-package dev.gnomus.quiztech.service;
+package dev.gnomus.quiztech.services;
 
 import java.util.List;
 import java.util.UUID;
 
 import org.springframework.http.ResponseEntity;
 
-import dev.gnomus.quiztech.domain.User;
-import dev.gnomus.quiztech.repository.UserRepository;
+import dev.gnomus.quiztech.domains.User;
+import dev.gnomus.quiztech.repositories.UserRepository;
 
 public class UserService {
 

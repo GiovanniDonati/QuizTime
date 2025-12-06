@@ -1,4 +1,4 @@
-package dev.gnomus.quiztech.controller;
+package dev.gnomus.quiztech.controllers;
 
 import java.util.List;
 import java.util.UUID;
@@ -8,7 +8,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import dev.gnomus.quiztech.service.UserService;
+
+import dev.gnomus.quiztech.services.UserService;
 
 @RestController
 @RequestMapping("/users")

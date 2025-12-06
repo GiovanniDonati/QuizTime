@@ -1,8 +1,9 @@
-package dev.gnomus.quiztech.domain;
+package dev.gnomus.quiztech.domains;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+import dev.gnomus.quiztech.enums.PermissionEnum;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -41,4 +42,7 @@ public class User {
 
     @Column(nullable = false)
     private LocalDateTime updatedAt;
+
+    @Column(nullable = false)
+    private PermissionEnum permission;
 }
