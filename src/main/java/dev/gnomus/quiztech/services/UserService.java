@@ -4,10 +4,12 @@ import java.util.List;
 import java.util.UUID;
 
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
 
 import dev.gnomus.quiztech.domains.User;
 import dev.gnomus.quiztech.repositories.UserRepository;
 
+@Service
 public class UserService {
 
     private final UserRepository userRepository;
